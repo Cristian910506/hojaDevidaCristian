@@ -1,0 +1,25 @@
+header {
+    background-color: rgb(27, 27, 66);
+ 
+   text-align: center;
+
+   
+   
+}
+h1 {
+    color: white;
+}
+h2 {
+    color: white;
+}
+.container-foto {
+  display: flex;               
+  justify-content: center;    
+  margin: 20px 0;              
+}
+
+.foto {
+  width: 180px;               
+  height: auto;
+  border-radius: 10px;        
+}
